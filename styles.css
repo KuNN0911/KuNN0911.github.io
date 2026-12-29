@@ -116,10 +116,13 @@ figure video, figure img {
 figure video { background: #101b22; }
 .control-demos {
   display: grid;
-  /* Match the two videos’ widths at a common height of 720px. */
-  grid-template-columns: minmax(0, 1076fr) minmax(0, 1280fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.3rem;
   margin-block: 1.4rem;
+}
+@media (min-width: 641px) {
+  /* Match the UR7e videos’ widths at a common height of 720px. */
+  #ramen .control-demos { grid-template-columns: minmax(0, 1076fr) minmax(0, 1280fr); }
 }
 .control-demos figure { margin: 0; }
 .control-demos h3 { margin-bottom: .65em; }

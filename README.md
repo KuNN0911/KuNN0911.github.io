@@ -17,6 +17,7 @@ Run `python3 -m http.server 3000` from the repository root. Visit `http://localh
   - The homepage and project page share `billiards.mp4`.
   - The UR7e project pairs `ur7e-rule-based.mp4` (rule-based control) with `ur7e.mp4` (robot learning).
   - The Latent Action Space (LAS) project uses `las.mp4`.
+  - The HuroCup project shows the Marathon and Sprint events in `hurocup-marathon.mp4` and `hurocup-sprint.mp4`.
 
 ## Deployment
 
