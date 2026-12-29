@@ -100,12 +100,20 @@
         </article>
 
         <article id="latent-actions">
-          <h2>Latent Action Space Research for Robot Manipulation</h2>
+          <h2>Latent Action Space (LAS) for Robot Manipulation</h2>
           <p class="date">Industrial Technology Research Institute · Oct 2025 – Jun 2026</p>
           <p>
             I represented changes in robot motion as discrete tokens. A visual policy used current and earlier frames from several RGB cameras to predict the next token. A decoder then combined that token with visual features to produce a seven-dimensional robot action.
           </p>
           <p>I built the dataset from recorded trajectories, trained the policy and decoder, and evaluated how well the complete system reproduced the recorded actions offline.</p>
+          <figure>
+            <video controls playsinline preload="metadata" width="1280" height="720"
+                   poster="../assets/las.webp" src="../assets/las.mp4"
+                   aria-label="Latent Action Space robot manipulation demonstration">
+              <a href="../assets/las.mp4">Watch the LAS demonstration (MP4)</a>
+            </video>
+            <figcaption>The robot picks up a topping from a plate and places it in the ramen bowl.</figcaption>
+          </figure>
         </article>
 
         <article id="automated-intelligent-billiard-robot">
@@ -131,10 +139,6 @@
           <p>
             For the VoyageMind travel assistant, I built a supervisor that routed requests to specialized agents. The agents combined live directions, weather and tourism data with conversation history stored in Redis.
           </p>
-          <figure>
-            <img src="../assets/voyage.svg" width="1000" height="380" loading="lazy"
-                 alt="Illustrated itinerary connecting landmarks across Taipei">
-          </figure>
           <p>
             For retrieval-augmented generation (RAG), I added checks for source relevance, unsupported claims and answer quality. I evaluated the system with RAGAS and improved benchmark answer accuracy from 82% to 96%. In a separate evaluation, a fine-tuned Llama 3.1 70B model achieved 74% accuracy on domain-specific tasks.
           </p>
@@ -145,10 +149,6 @@
           <p>
             For a Panasonic project at NTNU, I trained an LSTM model to predict indoor temperature and humidity. The controller combines these forecasts with a thermal comfort measure and each resident’s preferences. It can adjust the air conditioner and dehumidifier in advance, reducing unnecessary cooling.
           </p>
-          <figure>
-            <img src="../assets/climate.svg" width="1000" height="404" loading="lazy"
-                 alt="Temperature and humidity readings inform a forecast that controls two appliances">
-          </figure>
         </article>
 
         <article id="hurocup">
@@ -156,10 +156,6 @@
           <p>
             I developed a PID controller to keep a simulated humanoid robot on course. By adjusting the turn angle in small increments, the robot corrected its heading without swinging past the intended path. Our team placed first among 14 teams in the simulation league.
           </p>
-          <figure>
-            <img src="../assets/hurocup.svg" width="1000" height="380" loading="lazy"
-                 alt="A simulated humanoid robot correcting its heading as it follows a curved track">
-          </figure>
         </article>
       </main>
     </div>

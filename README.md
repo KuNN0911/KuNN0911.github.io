@@ -13,7 +13,10 @@ Run `python3 -m http.server 3000` from the repository root. Visit `http://localh
 - `publications.html` lists conference presentations.
 - `Feng_Chieh_Ku_CV.pdf` is linked directly. The previous `cv.html` address redirects to the PDF.
 - Keep the navigation and profile in sync across the three content pages. The shared styles and mobile menu behavior live in `styles.css` and `script.js`.
-- `assets/` holds local illustrations and the portrait. The homepage and project page share `assets/billiards.mp4` (1080p H.264 with AAC audio) and the poster frame `assets/billiards.webp`. The UR7e project pairs `assets/ur7e-rule-based.mp4` (rule-based control) with `assets/ur7e.mp4` (robot learning). Each uses its matching WebP poster.
+- `assets/` holds the portrait, profile icons and project videos. Each MP4 has a matching WebP poster taken from the video.
+  - The homepage and project page share `billiards.mp4`.
+  - The UR7e project pairs `ur7e-rule-based.mp4` (rule-based control) with `ur7e.mp4` (robot learning).
+  - The Latent Action Space (LAS) project uses `las.mp4`.
 
 ## Deployment
 
