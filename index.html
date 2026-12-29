@@ -8,22 +8,22 @@
     <meta property="og:description" content="Feng-Chieh Ku is a robotics MS student at the University of Michigan studying robot learning, sim-to-real transfer and embodied AI.">
     <meta property="og:type" content="website">
     <title>About Me - Feng-Chieh Ku</title>
-    <link rel="stylesheet" href="styles.css?v=2ad6aa83">
-    <script src="script.js?v=cb7cef4a" defer></script>
+    <link rel="stylesheet" href="styles.css?v=956fdeda">
+    <script src="script.js?v=d2e5f056" defer></script>
   </head>
   <body id="top">
     <header class="site-header">
       <nav class="wrap" aria-label="Main navigation">
-        <a class="brand" href="index.html">Feng-Chieh Ku</a>
+        <a class="brand" href="#top">Feng-Chieh Ku</a>
         <button type="button" class="menu" aria-label="Navigation" aria-controls="nav-links" aria-expanded="false">
           <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
             <path d="M2 5h20M2 12h20M2 19h20" fill="none" stroke="currentColor" stroke-width="2"/>
           </svg>
         </button>
         <div class="nav-links" id="nav-links">
-          <a href="index.html" aria-current="page">About Me</a>
+          <a href="#top" aria-current="location">About Me</a>
           <a href="Feng_Chieh_Ku_CV.pdf?v=93a1aba9" target="_blank" rel="noopener">CV</a>
-          <a href="portfolio/">Projects</a>
+          <a href="#projects">Projects</a>
         </div>
       </nav>
     </header>
@@ -51,29 +51,133 @@
           I am a master’s student in Robotics at the University of Michigan, Ann Arbor. My research focuses on how robots can learn manipulation skills from human demonstrations and reliably transfer those skills from simulation to the physical world.
         </p>
         <p>
-          In the <a href="https://brg.engin.umich.edu/" target="_blank" rel="noopener noreferrer">Barton Research Group (BRG)</a>, I developed a <a href="portfolio/#duaro">digital twin of a Kawasaki duAro</a> to predict how long a pick-and-place task would take. The model combines robot kinematics with data from 1,350 trials to account for changes in path, speed, and lift height.
+          In the <a href="https://brg.engin.umich.edu/" target="_blank" rel="noopener noreferrer">Barton Research Group (BRG)</a>, I developed a <a href="#duaro">digital twin of a Kawasaki duAro</a> to predict how long a pick-and-place task would take. The model combines robot kinematics with data from 1,350 trials to account for changes in path, speed, and lift height.
         </p>
         <p>
-          Earlier research at Taiwan’s Industrial Technology Research Institute included <a href="portfolio/#latent-actions">predicting robot actions from multiple camera views</a> and training two UR7e arms to <a href="portfolio/#ramen">place toppings in a bowl of ramen</a>. As an undergraduate at National Taiwan Normal University, I helped develop an <a href="portfolio/#automated-intelligent-billiard-robot">automated billiard robot</a> in <a href="https://sites.google.com/view/emca-lab/指導教授/簡介" target="_blank" rel="noopener noreferrer">Prof. Syuan-Yi Chen</a>’s EMCA Lab.
+          Earlier research at Taiwan’s Industrial Technology Research Institute included <a href="#latent-actions">predicting robot actions from multiple camera views</a> and training two UR7e arms to <a href="#ramen">place toppings in a bowl of ramen</a>. As an undergraduate at National Taiwan Normal University, I helped develop an <a href="#automated-intelligent-billiard-robot">automated billiard robot</a> in <a href="https://sites.google.com/view/emca-lab/指導教授/簡介" target="_blank" rel="noopener noreferrer">Prof. Syuan-Yi Chen</a>’s EMCA Lab.
         </p>
 
-        <section id="publications">
-          <h2>Publications &amp; Presentations</h2>
-          <ul>
-            <li id="projects">
-              <strong>Automated Intelligent Billiard Robot</strong><br>
-              Presented by Feng-Chieh Ku<br>
-              <em>International Conference on System Science and Engineering (ICSSE), 2024</em><br>
-              <a href="portfolio/#automated-intelligent-billiard-robot">Project details</a>
-              <figure>
-                <video controls playsinline preload="metadata" width="1920" height="1080"
-                       poster="assets/billiards.webp" src="assets/billiards.mp4"
-                       aria-label="Automated Intelligent Billiard Robot demonstration">
-                  <a href="assets/billiards.mp4">Watch the billiard robot demo (MP4)</a>
+        <section class="projects" id="projects" aria-labelledby="projects-title">
+          <h2 id="projects-title">Research Experience &amp; Projects</h2>
+          <article id="duaro">
+            <h3>Digital Twin Modeling for Robotic Pick-and-Place Operations</h3>
+            <p class="date">Barton Research Group (BRG), University of Michigan · Sep 2026 – Dec 2026</p>
+            <p>
+              A digital twin predicts pick-and-place cycle times for a Kawasaki duAro using a physics-based motion model calibrated with nonnegative least squares. Across 135 operating conditions, 1,350 robot trials yielded 10,800 command records for calibration and testing.
+            </p>
+            <figure class="results">
+              <figcaption>Reduction in mean absolute error compared with a speed-only baseline</figcaption>
+              <ul>
+                <li>Unseen paths <span style="--reduction: 25%" aria-hidden="true"></span><strong>25.0%</strong></li>
+                <li>Unseen speeds <span style="--reduction: 11.3%" aria-hidden="true"></span><strong>11.3%</strong></li>
+                <li>Unseen lift heights <span style="--reduction: 27.9%" aria-hidden="true"></span><strong>27.9%</strong></li>
+              </ul>
+            </figure>
+            <p>Grouped cross-validation tested the model on paths, speeds and lift heights absent from the training data.</p>
+          </article>
+
+          <article id="ramen">
+            <h3>Real-to-Sim-to-Real Learning for UR7e Ramen Manipulation</h3>
+            <p class="date">Industrial Technology Research Institute · Oct 2025 – Jun 2026</p>
+            <p>
+              A digital twin in Isaac Sim and Isaac Lab models two UR7e arms placing ramen toppings. The rule-based controller estimates each topping’s position and orientation using RealSense cameras and YOLO segmentation. The visual policies learn from human demonstrations and trajectories generated by MimicGen.
+            </p>
+            <p>
+              In a separate test, residual corrections raised the success rate of a state-based imitation policy from 90% to 94%. Visual student policies learned from teacher actions in parallel simulations.
+            </p>
+            <div class="control-demos">
+              <figure id="rule-based-control">
+                <h4 id="rule-based-title">Rule-Based Control</h4>
+                <video controls playsinline preload="none" width="1076" height="720"
+                       poster="assets/ur7e-rule-based.webp" src="assets/ur7e-rule-based.mp4"
+                       aria-labelledby="rule-based-title">
+                  <a href="assets/ur7e-rule-based.mp4">Watch the rule-based control demo (MP4)</a>
                 </video>
+                <figcaption>Placement time fell 52%, from 25 to 12 seconds.</figcaption>
               </figure>
-            </li>
-          </ul>
+              <figure id="robot-learning">
+                <h4 id="robot-learning-title">Robot Learning</h4>
+                <video controls playsinline preload="none" width="1920" height="1080"
+                       poster="assets/ur7e.webp" src="assets/ur7e.mp4"
+                       aria-labelledby="robot-learning-title">
+                  <a href="assets/ur7e.mp4">Watch the robot learning demo (MP4)</a>
+                </video>
+                <figcaption>85% success in simulation, over 60% on the robot.</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article id="latent-actions">
+            <h3>Latent Action Space (LAS) for Robot Manipulation</h3>
+            <p class="date">Industrial Technology Research Institute · Oct 2025 – Jun 2026</p>
+            <p>
+              The model encodes changes in robot motion as discrete tokens. A visual policy predicts the next token from current and past frames across several RGB cameras. A decoder combines the token with visual features to produce a seven-dimensional action.
+            </p>
+            <p>Recorded trajectories provided training data for the policy and decoder. Offline tests compared predicted actions with recorded actions.</p>
+            <figure>
+              <video controls playsinline preload="none" width="1280" height="720"
+                     poster="assets/las.webp" src="assets/las.mp4"
+                     aria-label="Latent Action Space robot manipulation demonstration">
+                <a href="assets/las.mp4">Watch the LAS demonstration (MP4)</a>
+              </video>
+              <figcaption>Moving a topping from plate to bowl.</figcaption>
+            </figure>
+          </article>
+
+          <article id="automated-intelligent-billiard-robot">
+            <h3>Automated Intelligent Billiard Robot</h3>
+            <p class="date">National Taiwan Normal University · Aug 2023 – Jun 2024</p>
+            <p>
+              OpenCV maps the overhead camera view to table coordinates. YOLOv8 identifies and locates the balls. A rule-based planner selects a shot and directs a six-axis arm through the xArm Python SDK. Ball recognition accuracy exceeded 95%, and overall task accuracy exceeded 85%.
+            </p>
+            <p class="date" id="publications">Presented by Feng-Chieh Ku at the 2024 International Conference on System Science and Engineering (ICSSE).</p>
+            <figure>
+              <video controls playsinline preload="none" width="1920" height="1080"
+                     poster="assets/billiards.webp" src="assets/billiards.mp4"
+                     aria-label="Automated Intelligent Billiard Robot demonstration">
+                <a href="assets/billiards.mp4">Watch the billiard robot demo (MP4)</a>
+              </video>
+              <figcaption>Arm and overhead views</figcaption>
+            </figure>
+          </article>
+
+          <article id="voyagemind">
+            <h3>LLM Agents, Retrieval and Enterprise AI Systems</h3>
+            <p class="date">Ret[AI]ling Data Co., Ltd. · Aug 2024 – Apr 2025</p>
+            <p>
+              VoyageMind’s supervisor routes travel questions to specialized agents. The agents combine live directions, weather and tourism data with conversation history stored in Redis.
+            </p>
+            <p>
+              The retrieval-augmented generation (RAG) system checks source relevance, flags unsupported claims and evaluates answer quality. In tests with RAGAS, benchmark accuracy rose from 82% to 96%. In a separate evaluation, a fine-tuned Llama 3.1 70B model achieved 74% accuracy on domain-specific tasks.
+            </p>
+          </article>
+
+          <article id="hurocup">
+            <h3>HuroCup ELSIROS Marathon</h3>
+            <p>
+              A PID controller makes small steering corrections to keep a simulated humanoid robot on course without overshooting turns. The team placed first out of 14 in the simulated marathon.
+            </p>
+            <div class="control-demos">
+              <figure>
+                <h4 id="marathon-title">Marathon</h4>
+                <video controls playsinline preload="none" width="1280" height="720"
+                       poster="assets/hurocup-marathon.webp" src="assets/hurocup-marathon.mp4"
+                       aria-labelledby="marathon-title">
+                  <a href="assets/hurocup-marathon.mp4">Watch the HuroCup Marathon (MP4)</a>
+                </video>
+                <figcaption>Turning at midfield.</figcaption>
+              </figure>
+              <figure>
+                <h4 id="sprint-title">Sprint</h4>
+                <video controls playsinline preload="none" width="1280" height="720"
+                       poster="assets/hurocup-sprint.webp" src="assets/hurocup-sprint.mp4"
+                       aria-labelledby="sprint-title">
+                  <a href="assets/hurocup-sprint.mp4">Watch the HuroCup Sprint (MP4)</a>
+                </video>
+                <figcaption>Running in a straight line.</figcaption>
+              </figure>
+            </div>
+          </article>
         </section>
       </main>
     </div>
