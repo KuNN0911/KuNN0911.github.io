@@ -113,7 +113,17 @@ figure video, figure img {
   height: auto;
   border-radius: 4px;
 }
-figure video { aspect-ratio: 16/9; background: #101b22; }
+figure video { background: #101b22; }
+.control-demos {
+  display: grid;
+  /* Match the two videos’ widths at a common height of 720px. */
+  grid-template-columns: minmax(0, 1076fr) minmax(0, 1280fr);
+  gap: 1.3rem;
+  margin-block: 1.4rem;
+}
+.control-demos figure { margin: 0; }
+.control-demos h3 { margin-bottom: .65em; }
+.control-demos figcaption { font-size: .9rem; color: var(--ink); margin-top: .75em; }
 figcaption { margin-top: 8px; color: var(--muted); font-size: .8rem; }
 .results {
   background: #f3f8fa;
@@ -217,6 +227,7 @@ footer .wrap {
   .portrait { width: 54px; height: 54px; }
   .profile h2 { font-size: 16px; }
   .projects h1 { margin-bottom: .9em; }
+  .control-demos { grid-template-columns: minmax(0, 1fr); }
   .results { padding: 1em; }
   .results li { grid-template-columns: 1fr auto; gap: .25em; }
   .results span { grid-area: 2 / 1 / 3 / -1; }

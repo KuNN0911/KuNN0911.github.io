@@ -8,7 +8,7 @@
     <meta property="og:description" content="Robotics and AI projects by Feng-Chieh Ku, including digital twins, robot manipulation, latent actions and a billiard robot.">
     <meta property="og:type" content="website">
     <title>Projects - Feng-Chieh Ku</title>
-    <link rel="stylesheet" href="../styles.css?v=6e69af0e">
+    <link rel="stylesheet" href="../styles.css?v=be78e2a2">
     <script src="../script.js?v=cb7cef4a" defer></script>
   </head>
   <body id="top">
@@ -68,18 +68,34 @@
           <h2>Real-to-Sim-to-Real Learning for UR7e Ramen Manipulation</h2>
           <p class="date">Industrial Technology Research Institute · Oct 2025 – Jun 2026</p>
           <p>
-            I built a digital twin of two UR7e arms in Isaac Sim and Isaac Lab. RealSense cameras and YOLO segmentation provided the object positions and orientations the arms needed to place ingredients in a bowl. A rule-based controller cut placement time from 25 to 12 seconds, a 52% reduction.
+            I built a digital twin of two UR7e arms in Isaac Sim and Isaac Lab to study how robots can place toppings in a bowl of ramen. I explored two approaches to controlling the arms.
           </p>
-          <figure>
-            <video controls playsinline preload="metadata" width="1920" height="1080"
-                   poster="../assets/ur7e.webp" src="../assets/ur7e.mp4"
-                   aria-label="UR7e robot placing ingredients in a bowl of ramen">
-              <a href="../assets/ur7e.mp4">Watch the UR7e ramen demonstration (MP4)</a>
-            </video>
-            <figcaption>A UR7e arm picks up a topping from a plate and places it in the ramen bowl.</figcaption>
-          </figure>
+          <div class="control-demos">
+            <figure id="rule-based-control">
+              <h3 id="rule-based-title">Rule-Based Control</h3>
+              <video controls playsinline preload="metadata" width="1076" height="720"
+                     poster="../assets/ur7e-rule-based.webp" src="../assets/ur7e-rule-based.mp4"
+                     aria-labelledby="rule-based-title">
+                <a href="../assets/ur7e-rule-based.mp4">Watch the rule-based control demo (MP4)</a>
+              </video>
+              <figcaption>
+                I used RealSense cameras and YOLO segmentation to estimate each ingredient’s position and orientation. The controller cut placement time from 25 to 12 seconds, a 52% reduction.
+              </figcaption>
+            </figure>
+            <figure id="robot-learning">
+              <h3 id="robot-learning-title">Robot Learning</h3>
+              <video controls playsinline preload="metadata" width="1920" height="1080"
+                     poster="../assets/ur7e.webp" src="../assets/ur7e.mp4"
+                     aria-labelledby="robot-learning-title">
+                <a href="../assets/ur7e.mp4">Watch the robot learning demo (MP4)</a>
+              </video>
+              <figcaption>
+                I trained visual policies on human demonstrations and additional trajectories generated with MimicGen. They succeeded in 85% of simulated trials and over 60% of trials on the physical robot.
+              </figcaption>
+            </figure>
+          </div>
           <p>
-            I trained visual policies on human demonstrations and additional trajectories generated with MimicGen. They succeeded in 85% of simulated trials and over 60% of trials on the physical robot. In a separate experiment, a residual policy corrected the actions of a state-based imitation policy, raising success from 90% to 94%. I also trained visual student policies using teacher actions from parallel simulations.
+            In a separate experiment, a residual policy corrected the actions of a state-based imitation policy, raising success from 90% to 94%. I also trained visual student policies using teacher actions from parallel simulations.
           </p>
         </article>
 
