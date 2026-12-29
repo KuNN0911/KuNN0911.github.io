@@ -3,12 +3,12 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Feng-Chieh Ku’s projects in robotic manipulation, computer vision, intelligent control and AI.">
+    <meta name="description" content="Robotics and AI projects by Feng-Chieh Ku, including digital twins, robot manipulation, latent actions and a billiard robot.">
     <meta property="og:title" content="Feng-Chieh Ku | Projects">
-    <meta property="og:description" content="Feng-Chieh Ku’s projects in robotic manipulation, computer vision, intelligent control and AI.">
+    <meta property="og:description" content="Robotics and AI projects by Feng-Chieh Ku, including digital twins, robot manipulation, latent actions and a billiard robot.">
     <meta property="og:type" content="website">
     <title>Projects - Feng-Chieh Ku</title>
-    <link rel="stylesheet" href="../styles.css?v=81ce4ddd">
+    <link rel="stylesheet" href="../styles.css?v=6e69af0e">
     <script src="../script.js?v=cb7cef4a" defer></script>
   </head>
   <body id="top">
@@ -22,7 +22,7 @@
         </button>
         <div class="nav-links" id="nav-links">
           <a href="../index.html">About Me</a>
-          <a href="../Feng_Chieh_Ku_CV.pdf" target="_blank" rel="noopener">CV</a>
+          <a href="../Feng_Chieh_Ku_CV.pdf?v=bc370d66" target="_blank" rel="noopener">CV</a>
           <a href="../portfolio/" aria-current="page">Projects</a>
         </div>
       </nav>
@@ -39,7 +39,7 @@
         <ul class="profile-links" id="profile-links">
           <li>Ann Arbor, MI</li>
           <li class="school">MS in Robotics, UMich</li>
-          <li class="email"><a href="mailto:henryku90911@gmail.com">Email</a></li>
+          <li class="email"><a href="mailto:chiehku@umich.edu">Email</a></li>
           <li class="github"><a href="https://github.com/KuNN0911">GitHub</a></li>
           <li class="linkedin"><a href="https://www.linkedin.com/in/feng-chieh-ku/">LinkedIn</a></li>
         </ul>
@@ -47,10 +47,52 @@
 
       <main class="projects">
         <h1>Projects</h1>
+        <article id="duaro">
+          <h2>Digital Twin Modeling for Robotic Pick-and-Place Operations</h2>
+          <p class="date">SMART Lab, University of Michigan · Sep 2026 – Dec 2026</p>
+          <p>
+            How long will a Kawasaki duAro take to move an object along a new path? I combined a physics-based model of the robot’s motion with nonnegative least squares calibration. I ran 1,350 trials across 135 operating conditions and collected 10,800 individual command records to develop and test the model.
+          </p>
+          <figure class="results">
+            <figcaption>Reduction in mean absolute error compared with a speed-only baseline</figcaption>
+            <ul>
+              <li>Unseen paths <span style="--reduction: 25%" aria-hidden="true"></span><strong>25.0%</strong></li>
+              <li>Unseen speeds <span style="--reduction: 11.3%" aria-hidden="true"></span><strong>11.3%</strong></li>
+              <li>Unseen lift heights <span style="--reduction: 27.9%" aria-hidden="true"></span><strong>27.9%</strong></li>
+            </ul>
+          </figure>
+          <p>I used grouped cross-validation to hold out entire paths, speeds or lift heights. The largest improvement came when predicting cycle times for lift heights the model had never seen.</p>
+        </article>
+
+        <article id="ramen">
+          <h2>Real-to-Sim-to-Real Learning for UR7e Ramen Manipulation</h2>
+          <p class="date">Industrial Technology Research Institute · Oct 2025 – Jun 2026</p>
+          <p>
+            I built a digital twin of two UR7e arms in Isaac Sim and Isaac Lab. RealSense cameras and YOLO segmentation provided the object positions and orientations the arms needed to place ingredients in a bowl. A rule-based controller cut placement time from 25 to 12 seconds, a 52% reduction.
+          </p>
+          <figure>
+            <img src="../assets/ramen.svg" width="1000" height="380" loading="lazy"
+                 alt="Illustration of two robotic arms placing ingredients in a bowl of ramen">
+          </figure>
+          <p>
+            I trained visual policies on human demonstrations and additional trajectories generated with MimicGen. They succeeded in 85% of simulated trials and over 60% of trials on the physical robot. In a separate experiment, a residual policy corrected the actions of a state-based imitation policy, raising success from 90% to 94%. I also trained visual student policies using teacher actions from parallel simulations.
+          </p>
+        </article>
+
+        <article id="latent-actions">
+          <h2>Latent Action Space Research for Robot Manipulation</h2>
+          <p class="date">Industrial Technology Research Institute · Oct 2025 – Jun 2026</p>
+          <p>
+            I represented changes in robot motion as discrete tokens. A visual policy used current and earlier frames from several RGB cameras to predict the next token. A decoder then combined that token with visual features to produce a seven-dimensional robot action.
+          </p>
+          <p>I built the dataset from recorded trajectories, trained the policy and decoder, and evaluated how well the complete system reproduced the recorded actions offline.</p>
+        </article>
+
         <article id="automated-intelligent-billiard-robot">
           <h2>Automated Intelligent Billiard Robot</h2>
+          <p class="date">National Taiwan Normal University · Aug 2023 – Jun 2024</p>
           <p>
-            I built a system that lets a six-axis robotic arm line up and take a billiards shot. OpenCV maps the camera view to the table, and YOLOv8 identifies each ball and its position. A rule-based controller selects a shot and sends the cue position and angle to the arm through the xArm Python SDK. The robot achieved over 85% shot accuracy in testing.
+            I used OpenCV to map an overhead camera view to the billiard table and YOLOv8 to identify the balls and their positions. The system achieved over 95% recognition accuracy. A rule-based planner selected the shot and directed a six-axis arm through the xArm Python SDK, achieving over 85% task accuracy.
           </p>
           <figure>
             <video controls playsinline preload="metadata" width="1920" height="1080"
@@ -60,17 +102,22 @@
             </video>
             <figcaption>The robotic arm and the overhead camera view, shown side by side.</figcaption>
           </figure>
+          <p>I presented this work at the <a href="../publications.html">International Conference on System Science and Engineering 2024</a>.</p>
         </article>
 
         <article id="voyagemind">
-          <h2>VoyageMind Travel Assistant</h2>
+          <h2>LLM Agents, Retrieval and Enterprise AI Systems</h2>
+          <p class="date">Ret[AI]ling Data Co., Ltd. · Aug 2024 – Apr 2025</p>
           <p>
-            A change in the weather can affect both a sightseeing plan and a dinner reservation. At Ret[AI]ling Data, I built a travel assistant that shares trip details across agents for hotels, restaurants, attractions and bookings. I used LangGraph to route requests, Redis to retain conversation history and live maps, weather and transit data to update recommendations.
+            For the VoyageMind travel assistant, I built a supervisor that routed requests to specialized agents. The agents combined live directions, weather and tourism data with conversation history stored in Redis.
           </p>
           <figure>
             <img src="../assets/voyage.svg" width="1000" height="380" loading="lazy"
                  alt="Illustrated itinerary connecting landmarks across Taipei">
           </figure>
+          <p>
+            For retrieval-augmented generation (RAG), I added checks for source relevance, unsupported claims and answer quality. I evaluated the system with RAGAS and improved benchmark answer accuracy from 82% to 96%. In a separate evaluation, a fine-tuned Llama 3.1 70B model achieved 74% accuracy on domain-specific tasks.
+          </p>
         </article>
 
         <article id="smart-home">
