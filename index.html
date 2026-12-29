@@ -8,7 +8,7 @@
     <meta property="og:description" content="Feng-Chieh Ku is a robotics MS student at the University of Michigan studying robot learning, sim-to-real transfer and embodied AI.">
     <meta property="og:type" content="website">
     <title>About Me - Feng-Chieh Ku</title>
-    <link rel="stylesheet" href="styles.css?v=82944bad">
+    <link rel="stylesheet" href="styles.css?v=2ad6aa83">
     <script src="script.js?v=cb7cef4a" defer></script>
   </head>
   <body id="top">
@@ -45,105 +45,35 @@
         </ul>
       </aside>
 
-      <main>
+      <main class="home">
         <h1 id="about">About Me</h1>
         <p>
-          I’m Feng-Chieh Ku, an MS student in Robotics at the University of Michigan, Ann Arbor. I study how robots can learn from demonstrations and simulation to carry out a sequence of tasks reliably in the real world.
+          I’m Feng-Chieh Ku, a master’s student in Robotics at the University of Michigan. I study how robots learn manipulation skills from human demonstrations and transfer those skills from simulation to the real world.
         </p>
         <p>
-          At Michigan’s SMART Lab, I modeled how long a <a href="portfolio/#duaro">Kawasaki duAro</a> takes to pick up and place an object. Previously, at the Industrial Technology Research Institute (ITRI), I trained <a href="portfolio/#ramen">two UR7e arms to place ramen ingredients</a> and studied how robots can learn actions from multiple camera views.
+          At Michigan’s SMART Lab, I built a <a href="portfolio/#duaro">digital twin of a Kawasaki duAro</a> to predict how long pick-and-place tasks would take.
+        </p>
+        <p>
+          Previously, at the Industrial Technology Research Institute in Taiwan, I trained two robotic arms to <a href="portfolio/#ramen">place toppings in a bowl of ramen</a>. I also studied how to predict a robot’s next action from <a href="portfolio/#latent-actions">multiple camera views</a>.
         </p>
 
-        <section id="projects">
-          <h2>Selected Projects <a href="portfolio/">View all →</a></h2>
-          <h3><a href="portfolio/#automated-intelligent-billiard-robot">Automated Intelligent Billiard Robot</a></h3>
-          <p>A six-axis xArm uses computer vision to identify balls, plan a shot and strike the cue ball.</p>
-          <figure>
-            <video controls playsinline preload="metadata" width="1920" height="1080"
-                   poster="assets/billiards.webp" src="assets/billiards.mp4"
-                   aria-label="Automated Intelligent Billiard Robot demonstration">
-              <a href="assets/billiards.mp4">Watch the billiard robot demo (MP4)</a>
-            </video>
-            <figcaption>The robotic arm and the overhead camera view, shown side by side.</figcaption>
-          </figure>
-        </section>
-
-        <section id="interests">
-          <h2>Research Interests</h2>
+        <section id="publications">
+          <h2>Publications &amp; Presentations</h2>
           <ul>
-            <li><strong>Robot learning.</strong> How can a robot learn a complex manipulation task from human demonstrations?</li>
-            <li><strong>Sim-to-real transfer.</strong> Which differences between a digital twin and a physical robot matter most when deploying a learned policy?</li>
-            <li><strong>Embodied AI.</strong> How can robots combine camera views and other sensor observations to make reliable decisions over many steps?</li>
+            <li id="projects">
+              <strong>Automated Intelligent Billiard Robot</strong><br>
+              Presented by Feng-Chieh Ku<br>
+              <em>International Conference on System Science and Engineering (ICSSE), 2024</em><br>
+              <a href="portfolio/#automated-intelligent-billiard-robot">Project details</a>
+              <figure>
+                <video controls playsinline preload="metadata" width="1920" height="1080"
+                       poster="assets/billiards.webp" src="assets/billiards.mp4"
+                       aria-label="Automated Intelligent Billiard Robot demonstration">
+                  <a href="assets/billiards.mp4">Watch the billiard robot demo (MP4)</a>
+                </video>
+              </figure>
+            </li>
           </ul>
-        </section>
-
-        <section id="education">
-          <h2>Education</h2>
-          <article>
-            <h3>University of Michigan, Ann Arbor, MI</h3>
-            <p>MS in Robotics <span class="date">· Aug 2026 – Present</span></p>
-            <ul>
-              <li>GPA of 4.0/4.0.</li>
-              <li>Coursework included Mathematics for Robotics and Robotic Systems Laboratory.</li>
-            </ul>
-          </article>
-          <article>
-            <h3>National Taiwan Normal University (NTNU), Taipei, Taiwan</h3>
-            <p>BS in Electrical Engineering <span class="date">· Sep 2021 – Jan 2025</span></p>
-            <ul>
-              <li>GPA of 4.17/4.3, ranked 1st of 61.</li>
-              <li>First place out of 30 in the Student Project Presentation and Competition, Fall 2023.</li>
-              <li>Selected coursework included machine learning, computer vision, reinforcement learning and intelligent humanoid robots.</li>
-            </ul>
-          </article>
-        </section>
-
-        <section id="research-experience">
-          <h2>Research Experience</h2>
-          <article>
-            <h3>SMART Lab, University of Michigan</h3>
-            <p class="date">Sep 2026 – Dec 2026</p>
-            <p>I used 1,350 physical robot trials to calibrate a <a href="portfolio/#duaro">digital twin for pick-and-place operations</a>. The model predicted cycle times more accurately than a speed-only baseline on new paths, speeds and lift heights.</p>
-          </article>
-          <article>
-            <h3>Industrial Technology Research Institute</h3>
-            <p class="date">Oct 2025 – Jun 2026</p>
-            <p>I studied <a href="portfolio/#latent-actions">latent action representations</a> for visual control and transferred policies from a simulated kitchen task to a <a href="portfolio/#ramen">dual-arm ramen preparation system</a>.</p>
-          </article>
-          <article>
-            <h3>National Taiwan Normal University</h3>
-            <p class="date">Aug 2023 – Jun 2024</p>
-            <p>I developed the billiard robot with support from a US$2,000 Undergraduate Research Scholarship from the Ministry of Science and Technology. I <a href="publications.html">presented the project at ICSSE 2024</a>.</p>
-          </article>
-        </section>
-
-        <section id="experience">
-          <h2>Professional Experience</h2>
-          <article>
-            <h3>Roboticist Intern, Industrial Technology Research Institute</h3>
-            <p class="date">Hsinchu, Taiwan · Oct 2025 – Jun 2026</p>
-            <p>I connected two UR7e arms and Robotiq grippers to their digital twins through ROS 2. I also built tools to collect demonstrations, compare policies and troubleshoot differences between simulation and hardware.</p>
-          </article>
-          <article>
-            <h3>AI Engineer Intern, Ret[AI]ling Data Co., Ltd.</h3>
-            <p class="date">Taipei, Taiwan · Aug 2024 – Apr 2025</p>
-            <p>I built <a href="portfolio/#voyagemind">AI assistants and retrieval systems</a> for tourism, government and enterprise applications. I deployed Flask and Redis services with Docker and set up on-premises language models for question answering and translation.</p>
-          </article>
-        </section>
-
-        <section id="skills">
-          <h2>Technical Skills</h2>
-          <ul>
-            <li><strong>Programming</strong> · Python, C/C++</li>
-            <li><strong>Robotics and vision</strong> · ROS 2, Isaac Sim, Isaac Lab, UR RTDE, RealSense, OpenCV, YOLOv8</li>
-            <li><strong>Robot learning</strong> · PyTorch, robomimic, Diffusion Policy, skrl PPO</li>
-            <li><strong>LLM systems</strong> · LangChain, LangGraph, RAG, RAGAS, MongoDB Atlas Vector Search, Redis, Docker, Flask</li>
-          </ul>
-        </section>
-
-        <section id="contact">
-          <h2>Contact</h2>
-          <p>For research questions or collaboration, reach me at <a href="mailto:chiehku@umich.edu">chiehku@umich.edu</a> or on <a href="https://www.linkedin.com/in/feng-chieh-ku/">LinkedIn</a>.</p>
         </section>
       </main>
     </div>

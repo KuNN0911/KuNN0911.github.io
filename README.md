@@ -8,7 +8,7 @@ Run `python3 -m http.server 3000` from the repository root. Visit `http://localh
 
 ## Editing
 
-- `index.html` contains the biography, featured project, education and research experience.
+- `index.html` contains a short biography and academic presentations with links to the related projects.
 - `portfolio/index.html` lists projects. Keep each article’s ID stable for links to individual projects. The previous `projects.html` address redirects here.
 - `publications.html` lists conference presentations.
 - `Feng_Chieh_Ku_CV.pdf` is linked directly. The previous `cv.html` address redirects to the PDF.
