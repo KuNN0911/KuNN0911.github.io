@@ -22,21 +22,3 @@ for (const button of toggles) {
   });
 }
 document.documentElement.classList.add("js");
-
-// Follow the visible section, including when a visitor opens a project directly.
-const projects = document.querySelector("#projects");
-if (projects) {
-  const aboutLink = document.querySelector('.nav-links a[href="#top"]');
-  const projectsLink = document.querySelector('.nav-links a[href="#projects"]');
-  const updateNavigation = () => {
-    const offset = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop);
-    const inProjects = projects.getBoundingClientRect().top <= offset + 1;
-    const current = inProjects ? projectsLink : aboutLink;
-    if (current.hasAttribute("aria-current")) return;
-    (inProjects ? aboutLink : projectsLink).removeAttribute("aria-current");
-    current.setAttribute("aria-current", "location");
-  };
-  window.addEventListener("scroll", updateNavigation, { passive: true });
-  window.addEventListener("resize", updateNavigation);
-  updateNavigation();
-}
