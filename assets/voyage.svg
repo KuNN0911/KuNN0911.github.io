@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 380" width="1000" height="380">
+  <title>A journey through Taipei</title>
+  <desc>A route connects a temple, Chiang Kai-shek Memorial Hall and Taipei 101 above a riverside train.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#d8f1f8"/><stop offset="1" stop-color="#fffcdf"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#84d9d8"/><stop offset="1" stop-color="#53babc"/>
+    </linearGradient>
+    <pattern id="windows" width="11" height="15" patternUnits="userSpaceOnUse">
+      <rect width="5" height="8" fill="#437d89"/>
+    </pattern>
+    <pattern id="tiles" width="5" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 0v4" stroke="#163e4c" stroke-width="2"/>
+    </pattern>
+    <pattern id="screen" width="7" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 0h7v8" fill="none" stroke="#d69f51" stroke-width="1.8"/>
+    </pattern>
+    <g id="bird" fill="none" stroke="#44848b" stroke-width="2" stroke-linecap="round">
+      <path d="M-9-3Q-3-4 0 2Q3-4 9-3"/>
+    </g>
+    <g id="cloud" fill="white">
+      <path d="M0 0Q2-14 24-13C27-37 63-41 71-18Q91-22 94-9Q116-9 118 0Z"/>
+      <rect x="36" y="5" width="94" height="4" rx="2"/>
+    </g>
+    <g id="block">
+      <path fill="#f6f2d4" d="M0 0h42v100H0z"/>
+      <path fill="#93c7be" d="M42 0h15v100H42z"/>
+      <path fill="url(#windows)" d="M4 7h35v87H4z"/>
+      <path fill="#588c91" d="M0 0h57v5H0zM12-8h23v8H12z"/>
+    </g>
+    <g id="tree">
+      <ellipse cy="-28" rx="12" ry="21" fill="currentColor"/>
+      <path d="M0 0v-38m0 14 7-9m-7 16-7-9" stroke="#195f5b" stroke-width="2" fill="none"/>
+    </g>
+    <g id="park">
+      <use xlink:href="#tree" transform="translate(0 -1) scale(.86 .7)" color="#3c9b78"/>
+      <use xlink:href="#tree" transform="translate(14) scale(.8 1.2)" color="#83bf6f"/>
+      <use xlink:href="#tree" transform="translate(32) scale(1.2 .92)" color="#38916b"/>
+      <use xlink:href="#tree" transform="translate(50) scale(.75 1.1)" color="#5db178"/>
+      <use xlink:href="#tree" transform="translate(63) scale(.9 .7)" color="#b2ce66"/>
+    </g>
+    <g id="pin">
+      <path fill="#f55c48" stroke="white" stroke-width="3" d="M0 0C-4-6-20-20-20-32a20 20 0 0 1 40 0C20-20 4-6 0 0Z"/>
+      <circle cy="-32" r="8" fill="white"/>
+    </g>
+    <g id="tier">
+      <path fill="#36a7a3" d="M-26 0h52l-5 22h-42z"/>
+      <path fill="#197187" d="M6 0h20l-5 22H4z"/>
+      <path stroke="#c1efdc" opacity=".85" fill="none" d="M-21 4l3 16m1-16 2 16m2-16 2 16m3-16 1 16m4-16v16M1 4v16M8 4 6 20M12 4l-2 16m6-16-2 16m6-16-3 16"/>
+      <path stroke="#157580" fill="none" d="M-24 8h48m-47 5h46m-45 5h44"/>
+      <path fill="#135469" d="M-28-2h56v4h-56zM-21 21h42v2h-42Z"/>
+      <path fill="#9bddc7" d="M-28-2h56v2h-56z"/>
+    </g>
+    <g id="car">
+      <rect rx="4" width="79" height="23" fill="#fffdf0"/>
+      <path d="M0 16h79v5H0z" fill="#2a91b4"/>
+      <path fill="#246379" d="M4 4h14v8H4zm16 0h13v8H20zm26 0h13v8H46zm15 0h14v8H61z"/>
+      <rect x="35" y="2" width="9" height="19" rx="1" fill="#a6d5da"/>
+      <path stroke="#376871" d="M39.5 2v19"/>
+      <path stroke="#243e49" stroke-width="4" d="M8 24h14m34 0h14"/>
+    </g>
+    <g id="lantern">
+      <path stroke="#7c342b" stroke-width="3" d="M0-11v27"/>
+      <ellipse rx="7" ry="9" fill="#f55532"/>
+      <path stroke="#ffb246" stroke-width="2" d="M-4-8h8M-4 8h8M-2 14h4"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1000v380H0z"/>
+  <circle cx="789" cy="77" r="48" fill="#ffd472"/>
+  <use xlink:href="#cloud" transform="translate(-17 66) scale(1.07)"/>
+  <use xlink:href="#cloud" transform="translate(269 52) scale(.85)"/>
+  <use xlink:href="#cloud" transform="translate(516 84) scale(.94)"/>
+  <use xlink:href="#cloud" transform="translate(781 111) scale(.82)"/>
+  <use xlink:href="#cloud" transform="translate(920 49) scale(.92)"/>
+  <use xlink:href="#bird" x="247" y="79"/><use xlink:href="#bird" x="213" y="57"/>
+  <use xlink:href="#bird" transform="translate(233 65) scale(.6)"/>
+  <use xlink:href="#bird" x="504" y="58"/><use xlink:href="#bird" x="526" y="37"/>
+  <path fill="#b7dfd9" d="M0 98 72 127 112 114 153 133 215 103 305 165 389 118 423 142 491 107 528 129 549 119 631 167 698 100 751 145 792 123 819 138 904 80 1000 121V280H0Z"/>
+  <path fill="#8bcabc" d="M0 115Q52 126 93 149T191 158L271 140Q317 133 376 174T470 164Q514 133 548 147L623 169Q671 139 749 169Q770 172 825 145L894 106 937 127 1000 88V300H0Z"/>
+  <path fill="#67ae9d" d="M0 155Q94 146 182 191T310 191Q389 149 449 188T592 175Q629 156 724 190T932 142L1000 130V278H0Z"/>
+  <!-- Distant city -->
+  <path fill="#87bfbe" d="M0 168h50v25h31v-10h42v27h72v-38h26v10h26v-34h24v36h12v14h20v-71h26v31h21v24h12v-13h39v36h88v-28h34v-12h28v-16h30v50h161v-12h31v-26h17v-12h24v40h64v-22h20v-11h15v-36h26v54h52v102H0Z"/>
+  <use xlink:href="#block" transform="translate(9 196) scale(.76 .75)"/>
+  <use xlink:href="#block" x="209" y="191"/>
+  <use xlink:href="#block" transform="translate(279 170) scale(.85 1.1)"/>
+  <use xlink:href="#block" transform="translate(325 192) scale(.7 .85)"/>
+  <use xlink:href="#block" transform="translate(525 200) scale(.8 .8)"/>
+  <use xlink:href="#block" transform="translate(775 187) scale(.9 1)"/>
+  <use xlink:href="#block" transform="translate(913 151) scale(.89 1.2)"/>
+  <use xlink:href="#block" x="965" y="175"/>
+  <!-- Temple -->
+  <g transform="translate(142 0)">
+    <path fill="#8e362b" d="M-72 220H72v53H-72zM-45 177h90v37h-90z"/>
+    <path fill="#562a26" d="M-64 231H64v40H-64zM-42 185h84v34h-84z"/>
+    <path fill="url(#screen)" d="M-63 242h42v25h-42zM21 242h42v25H21zM-40 189h80v18h-80z"/>
+    <path stroke="#ed603a" stroke-width="6" d="M-58 220v53m33-53v53m50-53v53m33-53v53M-32 175v32m64-32v32"/>
+    <path fill="#e48238" stroke="#9e4824" stroke-width="2" d="M-85 209Q-69 223-30 194h60Q69 223 85 209L70 226H-70Z"/>
+    <path fill="#ffb844" stroke="#9e4824" stroke-width="2" d="M-58 161Q-49 177-24 148h48Q49 177 58 161L45 181H-45Z"/>
+    <path fill="#d75d31" d="M-42 175h84v5h-84zm-23 45H65v5H-65z"/>
+    <path fill="none" stroke="#aa4626" stroke-width="4" stroke-linecap="round" d="M-34 140q4 8 15 8h38q11 0 15-8M0 135v12"/>
+    <circle cy="139" r="6" fill="#ffc044"/>
+    <use xlink:href="#lantern" x="-44" y="236"/><use xlink:href="#lantern" x="44" y="236"/>
+    <path fill="#ffe199" d="M-16 221h32v12h-32z"/>
+    <path fill="#5a898b" d="M-76 267H76v4H-76zm-6 5H82v4H-82Z"/>
+  </g>
+  <!-- Memorial hall -->
+  <g transform="translate(441 0)">
+    <path fill="#fffae9" d="M-55 195H55v64H-55z"/>
+    <path fill="#b3d6d2" d="M29 195h26v65H29zM-55 198h110v9H-55z"/>
+    <path fill="#205170" d="M-76 199Q-31 180 0 134Q31 180 76 199Z"/>
+    <path fill="#2d7c9a" d="M-76 199Q-31 180 0 134Q-21 184-27 199Z"/>
+    <path fill="#296e8e" d="M-27 199Q-21 184 0 134Q21 184 27 199Z"/>
+    <path fill="url(#tiles)" d="M-76 199Q-31 180 0 134Q31 180 76 199Z"/>
+    <path stroke="#fbbb43" stroke-width="4" d="M0 120v19"/>
+    <circle cy="131" r="5" fill="#fcba47"/>
+    <path fill="#204c64" d="M-75 196H75v5H-75zM-20 253V228a20 20 0 0 1 40 0v25z"/>
+    <path fill="#f1f2e7" d="M-68 248H68v10H-68zm-14 11H82v13H-82z"/>
+    <path stroke="#90baba" stroke-width="2" d="M-68 253H68m-150 13H82"/>
+    <path fill="#96b4b5" stroke="#fffdf4" stroke-width="5" d="M-42 274l21-29h42l21 29Z"/>
+    <path stroke="#f9f8e3" stroke-width="2" d="M-30 254H30m-64 7h68m-70 7h72M0 246v24"/>
+  </g>
+  <!-- Taipei 101 -->
+  <g transform="translate(692 0)">
+    <path stroke="#1d6375" stroke-width="3" d="M0 12v28"/>
+    <path fill="#338d99" d="M-4 25h8v16h-8zM-9 33H9v20H-9zM-14 41h28v19h-28zM-25 207H25l11 61h-72Z"/>
+    <path stroke="#17516b" stroke-width="3" d="M-10 33h20M-14 41h28m-31 8h34m-42 177h50m-52 13h54m-56 13h58"/>
+    <path fill="#1d687d" d="M4 217h20l10 47H6Z"/>
+    <use xlink:href="#tier" y="51"/><use xlink:href="#tier" y="72"/>
+    <use xlink:href="#tier" y="93"/><use xlink:href="#tier" y="114"/>
+    <use xlink:href="#tier" y="135"/><use xlink:href="#tier" y="156"/>
+    <use xlink:href="#tier" y="177"/><use xlink:href="#tier" y="198"/>
+    <circle cx="-9" cy="221" r="8" stroke="#ffe28b" stroke-width="3" fill="#18747a"/>
+    <path fill="#a0d3b9" d="M-41 257h82v16h-82z"/>
+  </g>
+  <path d="M0 271H1000v109H0Z" fill="url(#water)"/>
+  <path stroke="#d4ecae" stroke-width="6" d="M0 272h1000"/>
+  <use xlink:href="#park" y="272"/><use xlink:href="#park" x="210" y="272"/>
+  <use xlink:href="#park" transform="translate(286 272) scale(1.18 .95)"/>
+  <use xlink:href="#park" transform="translate(520 272) scale(1.8 1.3)"/>
+  <use xlink:href="#park" x="724" y="270"/><use xlink:href="#park" x="810" y="267"/>
+  <use xlink:href="#park" x="900" y="268"/>
+  <!-- Itinerary -->
+  <defs><path id="route" d="M-6 108C22 138 81 89 142 112S271 139 333 102 403 101 441 95Q503 84 551 117C618 164 576 218 618 218S746 215 780 149Q803 100 870 95T1010 66" /></defs>
+  <use xlink:href="#route" stroke="white" stroke-width="6" fill="none"/>
+  <use xlink:href="#route" stroke="#f55c48" stroke-width="3" stroke-dasharray="7 7" fill="none"/>
+  <use xlink:href="#pin" x="142" y="112"/><use xlink:href="#pin" x="441" y="95"/>
+  <use xlink:href="#pin" x="618" y="218"/><use xlink:href="#pin" x="870" y="95"/>
+  <path stroke="#cbf8e7" stroke-linecap="round" stroke-width="3" d="M110 298h19m135 27h58m-129 16h31m124-58h40m-23 66h74m64-17h43m-38 26h52m-427-10h20m561 8h16m39-30h60"/>
+  <path stroke="#339caa" stroke-linecap="round" stroke-width="3" d="M107 340h38m91-43h50m5 52h65m82-42h41m-112 20h29m-308 35h12m244 3h65m150-62h42m-29 40h38"/>
+  <!-- Riverside metro -->
+  <path fill="#799fa6" d="M100 292h20v28h-20zm138 0h20v28h-20zm138 0h20v28h-20zM513 292h20v37h-20zm119 1h20v50h-20zm119 0h20v40h-20zm119 0h20v40h-20z"/>
+  <path fill="#376174" d="M0 284h1000v16H0Z"/>
+  <path stroke="#ffe7ad" stroke-width="5" d="M0 289H1000"/>
+  <g transform="translate(567 258)">
+    <use xlink:href="#car" x="80"/><use xlink:href="#car" x="160"/><use xlink:href="#car" x="240"/>
+    <path fill="#fffdf0" d="M0 23Q9 0 35 0H79v23z"/>
+    <path fill="#286987" d="M6 14Q17 2 36 2L24 14zm32-10h14v8H38zm21 0h15v8H59z"/>
+    <path fill="#2a91b4" d="M4 16h75v5H2z"/>
+    <path stroke="#243e49" stroke-width="4" d="M25 24h12m19 0h14"/>
+  </g>
+  <g transform="translate(280 346)">
+    <path fill="#174867" d="M-19 0h52l-11 9h-35Z"/>
+    <path fill="#fffdf0" d="M0-31v28h29Z"/>
+    <path fill="#f56449" d="M-3-24v21h-15Z"/>
+    <path stroke="#c8fff3" stroke-width="3" stroke-linecap="round" d="M-29 10h53m-68 6h34"/>
+  </g>
+  <path fill="#388e70" d="M0 271q50 0 82 59t170 50H0zm434 109q113-22 223-17t146-44q15-24 71-41t126-73v175Z"/>
+  <use xlink:href="#park" transform="translate(817 326) scale(1.7 1.5)"/>
+  <use xlink:href="#park" transform="translate(909 327) scale(1.6 2.25)"/>
+  <use xlink:href="#park" transform="translate(9 349) scale(1.35 1.7)"/>
+  <path fill="#1a6865" d="M0 328q38-2 52 21 19-10 42 11 30-13 54 20H0zm686 52q55-49 116-33 27-45 83-13 50-54 115-20v66Z"/>
+</svg>

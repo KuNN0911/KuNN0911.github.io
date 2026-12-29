@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Feng-Chieh Ku’s projects in robotic manipulation, computer vision, intelligent control and AI.">
+    <meta property="og:title" content="Feng-Chieh Ku | Projects">
+    <meta property="og:description" content="Feng-Chieh Ku’s projects in robotic manipulation, computer vision, intelligent control and AI.">
+    <meta property="og:type" content="website">
+    <title>Projects - Feng-Chieh Ku</title>
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../script.js" defer></script>
+  </head>
+  <body id="top">
+    <header class="site-header">
+      <nav class="wrap" aria-label="Main navigation">
+        <a class="brand" href="../index.html">Feng-Chieh Ku</a>
+        <button type="button" class="menu" aria-label="Navigation" aria-controls="nav-links" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+            <path d="M2 5h20M2 12h20M2 19h20" fill="none" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="../index.html">About Me</a>
+          <a href="../Feng_Chieh_Ku_CV.pdf" target="_blank" rel="noopener">CV</a>
+          <a href="../portfolio/" aria-current="page">Projects</a>
+        </div>
+      </nav>
+    </header>
+
+    <div class="wrap layout">
+      <aside class="profile" aria-label="Researcher profile">
+        <img class="portrait" src="../assets/portrait.webp" width="176" height="176" alt="Feng-Chieh Ku">
+        <div>
+          <h2>Feng-Chieh Ku</h2>
+          <p>Robotics Researcher</p>
+        </div>
+        <button type="button" class="follow" aria-expanded="false" aria-controls="profile-links">Follow</button>
+        <ul class="profile-links" id="profile-links">
+          <li>Taipei, Taiwan</li>
+          <li class="school">B.S. in EE, NTNU</li>
+          <li class="email"><a href="mailto:henryku90911@gmail.com">Email</a></li>
+          <li class="github"><a href="https://github.com/KuNN0911">GitHub</a></li>
+          <li class="linkedin"><a href="https://www.linkedin.com/in/feng-chieh-ku/">LinkedIn</a></li>
+        </ul>
+      </aside>
+
+      <main class="projects">
+        <h1>Projects</h1>
+        <article id="automated-intelligent-billiard-robot">
+          <h2>Automated Intelligent Billiard Robot</h2>
+          <p>
+            I built a system that lets a six-axis robotic arm line up and take a billiards shot. OpenCV maps the camera view to the table, and YOLOv8 identifies each ball and its position. A rule-based controller selects a shot and sends the cue position and angle to the arm through the xArm Python SDK. The robot achieved over 85% shot accuracy in testing.
+          </p>
+          <figure>
+            <video controls playsinline preload="metadata" width="1920" height="1080"
+                   poster="../assets/billiards.webp" src="../assets/billiards.mp4"
+                   aria-label="Automated Intelligent Billiard Robot demonstration">
+              <a href="../assets/billiards.mp4">Watch the billiard robot demo (MP4)</a>
+            </video>
+            <figcaption>The robotic arm and the overhead camera view, shown side by side.</figcaption>
+          </figure>
+        </article>
+
+        <article id="voyagemind">
+          <h2>VoyageMind Travel Assistant</h2>
+          <p>
+            A change in the weather can affect both a sightseeing plan and a dinner reservation. At Ret[AI]ling Data, I built a travel assistant that shares trip details across agents for hotels, restaurants, attractions and bookings. I used LangGraph to route requests, Redis to retain conversation history and live maps, weather and transit data to update recommendations.
+          </p>
+          <figure>
+            <img src="../assets/voyage.svg" width="1000" height="380" loading="lazy"
+                 alt="Illustrated itinerary connecting landmarks across Taipei">
+          </figure>
+        </article>
+
+        <article id="smart-home">
+          <h2>Energy-Saving Control for Smart Home Appliances</h2>
+          <p>
+            For a Panasonic project at NTNU, I trained an LSTM model to predict indoor temperature and humidity. The controller combines these forecasts with a thermal comfort measure and each resident’s preferences. It can adjust the air conditioner and dehumidifier in advance, reducing unnecessary cooling.
+          </p>
+          <figure>
+            <img src="../assets/climate.svg" width="1000" height="404" loading="lazy"
+                 alt="Temperature and humidity readings inform a forecast that controls two appliances">
+          </figure>
+        </article>
+
+        <article id="hurocup">
+          <h2>HuroCup ELSIROS Marathon</h2>
+          <p>
+            I developed a PID controller to keep a simulated humanoid robot on course. By adjusting the turn angle in small increments, the robot corrected its heading without swinging past the intended path. Our team placed first among 14 teams in the simulation league.
+          </p>
+          <figure>
+            <img src="../assets/hurocup.svg" width="1000" height="380" loading="lazy"
+                 alt="A simulated humanoid robot correcting its heading as it follows a curved track">
+          </figure>
+        </article>
+      </main>
+    </div>
+
+    <footer>
+      <div class="wrap">
+        <span>© <span id="year"></span> Feng-Chieh Ku</span>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>

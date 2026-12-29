@@ -3,73 +3,65 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Publications by Feng-Chieh Ku.">
-    <meta property="og:title" content="Feng-Chieh Ku | Publications">
-    <meta property="og:description" content="Research papers, manuscripts, and publication records.">
+    <meta name="description" content="Conference presentations by Feng-Chieh Ku.">
+    <meta property="og:title" content="Feng-Chieh Ku | Publications and Talks">
+    <meta property="og:description" content="Conference presentations by Feng-Chieh Ku.">
     <meta property="og:type" content="website">
-    <meta name="theme-color" content="#101820">
-    <title>Feng-Chieh Ku | Publications</title>
+    <title>Publications and Talks - Feng-Chieh Ku</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
   </head>
-  <body>
+  <body id="top">
     <header class="site-header">
-      <a class="brand" href="index.html" aria-label="Feng-Chieh Ku home">
-        <span class="brand-mark">FK</span>
-        <span>Feng-Chieh Ku</span>
-      </a>
-      <nav class="nav" aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a class="active" href="publications.html" aria-current="page">Publications</a>
-        <a href="projects.html">Projects</a>
-        <a href="Feng_Chieh_Ku_CV.pdf" target="_blank" rel="noreferrer">CV</a>
-        <a href="index.html#contact">Contact</a>
+      <nav class="wrap" aria-label="Main navigation">
+        <a class="brand" href="index.html">Feng-Chieh Ku</a>
+        <button type="button" class="menu" aria-label="Navigation" aria-controls="nav-links" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+            <path d="M2 5h20M2 12h20M2 19h20" fill="none" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="index.html">About Me</a>
+          <a href="Feng_Chieh_Ku_CV.pdf" target="_blank" rel="noopener">CV</a>
+          <a href="portfolio/">Projects</a>
+        </div>
       </nav>
     </header>
 
-    <main id="top">
-      <section class="page-hero">
-        <p class="eyebrow">Research output</p>
-        <h1>Publications</h1>
-        <p class="intro">
-          A dedicated place for papers, preprints, manuscripts, conference work, and selected writing.
-        </p>
-      </section>
+    <div class="wrap layout">
+      <aside class="profile" aria-label="Researcher profile">
+        <img class="portrait" src="assets/portrait.webp" width="176" height="176" alt="Feng-Chieh Ku">
+        <div>
+          <h2>Feng-Chieh Ku</h2>
+          <p>Robotics Researcher</p>
+        </div>
+        <button type="button" class="follow" aria-expanded="false" aria-controls="profile-links">Follow</button>
+        <ul class="profile-links" id="profile-links">
+          <li>Taipei, Taiwan</li>
+          <li class="school">B.S. in EE, NTNU</li>
+          <li class="email"><a href="mailto:henryku90911@gmail.com">Email</a></li>
+          <li class="github"><a href="https://github.com/KuNN0911">GitHub</a></li>
+          <li class="linkedin"><a href="https://www.linkedin.com/in/feng-chieh-ku/">LinkedIn</a></li>
+        </ul>
+      </aside>
 
-      <section class="section publication-list" aria-label="Publication list">
-        <article class="publication-item">
-          <span class="publication-year">2026</span>
-          <div>
-            <h2>Publication Title</h2>
-            <p class="authors">Feng-Chieh Ku, Coauthor Name, Coauthor Name</p>
-            <p>Venue or journal name. Add a short note about the method, contribution, or status.</p>
-            <div class="inline-links">
-              <span class="resource-pill">Paper</span>
-              <span class="resource-pill">Code</span>
-              <span class="resource-pill">BibTeX</span>
-            </div>
-          </div>
+      <main>
+        <h1>Publications and Talks</h1>
+        <article>
+          <h2>International Conference on System Science and Engineering 2024</h2>
+          <p class="date">National Yang Ming Chiao Tung University, Taiwan</p>
+          <p>
+            I presented machine learning, computer vision and reinforcement learning techniques as part of my work on the <a href="portfolio/#automated-intelligent-billiard-robot">automated billiard robot</a>.
+          </p>
         </article>
+      </main>
+    </div>
 
-        <article class="publication-item">
-          <span class="publication-year">2025</span>
-          <div>
-            <h2>Working Paper or Manuscript</h2>
-            <p class="authors">Feng-Chieh Ku</p>
-            <p>Reserve this area for preprints, course research, workshop papers, or technical reports.</p>
-            <div class="inline-links">
-              <span class="resource-pill">Preprint</span>
-              <span class="resource-pill">Slides</span>
-            </div>
-          </div>
-        </article>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <span>© <span id="year"></span> Feng-Chieh Ku</span>
-      <a href="#top">Back to top</a>
+    <footer>
+      <div class="wrap">
+        <span>© <span id="year"></span> Feng-Chieh Ku</span>
+        <a href="#top">Back to top ↑</a>
+      </div>
     </footer>
-
-    <script src="script.js"></script>
   </body>
 </html>

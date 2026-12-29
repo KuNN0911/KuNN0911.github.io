@@ -3,168 +3,119 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Feng-Chieh Ku's robotics research profile, projects, publications, and CV.">
-    <meta property="og:title" content="Feng-Chieh Ku">
-    <meta property="og:description" content="Robotics research profile, projects, publications, and contact links.">
+    <meta name="description" content="Feng-Chieh Ku’s robotics research, projects, education and experience.">
+    <meta property="og:title" content="Feng-Chieh Ku | About Me">
+    <meta property="og:description" content="Feng-Chieh Ku’s robotics research, projects, education and experience.">
     <meta property="og:type" content="website">
-    <meta name="theme-color" content="#101820">
-    <title>Feng-Chieh Ku | Home</title>
-    <link rel="preconnect" href="https://github.com">
+    <title>About Me - Feng-Chieh Ku</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
   </head>
-  <body>
+  <body id="top">
     <header class="site-header">
-      <a class="brand" href="index.html" aria-label="Feng-Chieh Ku home">
-        <span class="brand-mark">FK</span>
-        <span>Feng-Chieh Ku</span>
-      </a>
-      <nav class="nav" aria-label="Main navigation">
-        <a class="active" href="index.html" aria-current="page">Home</a>
-        <a href="publications.html">Publications</a>
-        <a href="projects.html">Projects</a>
-        <a href="Feng_Chieh_Ku_CV.pdf" target="_blank" rel="noreferrer">CV</a>
-        <a href="#contact">Contact</a>
+      <nav class="wrap" aria-label="Main navigation">
+        <a class="brand" href="index.html">Feng-Chieh Ku</a>
+        <button type="button" class="menu" aria-label="Navigation" aria-controls="nav-links" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+            <path d="M2 5h20M2 12h20M2 19h20" fill="none" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="index.html" aria-current="page">About Me</a>
+          <a href="Feng_Chieh_Ku_CV.pdf" target="_blank" rel="noopener">CV</a>
+          <a href="portfolio/">Projects</a>
+        </div>
       </nav>
     </header>
 
-    <main id="top">
-      <section id="about" class="profile-hero" aria-labelledby="about-title">
-        <div class="profile-card">
-          <img src="assets/profile_photo.jpg" alt="Feng-Chieh Ku">
-          <h1>Feng-Chieh Ku</h1>
+    <div class="wrap layout">
+      <aside class="profile" aria-label="Researcher profile">
+        <img class="portrait" src="assets/portrait.webp" width="176" height="176" alt="Feng-Chieh Ku">
+        <div>
+          <h2>Feng-Chieh Ku</h2>
           <p>Robotics Researcher</p>
-          <div class="profile-links" aria-label="Profile links">
-            <a href="https://github.com/KuNN0911" target="_blank" rel="noreferrer">
-              <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.9.6-3.5-1.2-3.5-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 0 1.6 1.1 1.6 1.1.9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.7-1.4-2.3-.3-4.7-1.2-4.7-5A3.9 3.9 0 0 1 6.6 9c-.1-.3-.4-1.3.1-2.7 0 0 .9-.3 2.8 1a9.5 9.5 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.4 4.7-4.7 5 .4.3.8 1 .8 2v2.3c0 .3.2.6.8.5A10 10 0 0 0 12 2Z"></path>
-              </svg>
-              <span>GitHub</span>
-            </a>
-            <a href="Feng_Chieh_Ku_CV.pdf" target="_blank" rel="noreferrer">
-              <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M6 2h8l4 4v16H6V2Zm7 1.8V7h3.2L13 3.8ZM8 11h8v1.7H8V11Zm0 4h8v1.7H8V15Z"></path>
-              </svg>
-              <span>CV</span>
-            </a>
-            <a href="https://www.linkedin.com/in/feng-chieh-ku/" target="_blank" rel="noreferrer">
-              <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M5 3.8A2.2 2.2 0 1 1 5 8.2a2.2 2.2 0 0 1 0-4.4ZM3.2 10h3.6v10H3.2V10Zm5.8 0h3.4v1.4c.5-.8 1.5-1.7 3.2-1.7 3.4 0 4 2.2 4 5.1V20H16v-4.6c0-1.1 0-2.6-1.6-2.6s-1.8 1.2-1.8 2.5V20H9V10Z"></path>
-              </svg>
-              <span>LinkedIn</span>
-            </a>
-            <span class="reserved-link" aria-label="Google Scholar profile reserved">
-              <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M12 3 2 8l10 5 8-4v5h2V8L12 3Zm-5 9.6V16c0 2 2.2 3.5 5 3.5s5-1.5 5-3.5v-3.4l-5 2.5-5-2.5Z"></path>
-              </svg>
-              <span>Google Scholar</span>
-            </span>
-          </div>
         </div>
-        <div class="hero-copy about-copy">
-          <p class="eyebrow">About</p>
-          <h2 id="about-title">About Me</h2>
-          <div class="about-text">
-            <p>
-              Hello! I am Feng-Chieh Ku, a robotics researcher passionate about developing intelligent robotic systems that can bridge the gap between simulation and the real world. My research interests lie at the intersection of robot learning, imitation learning, sim-to-real transfer, digital twins, and autonomous robotic manipulation.
-            </p>
-            <p>
-              Currently, I am working on scalable robotic manipulation systems using NVIDIA Isaac Sim / Isaac Lab and real robotic platforms such as UR manipulators. My work focuses on leveraging simulation, vision-based policy learning, and real-world deployment to enable robots to perform precise manipulation tasks in complex environments. I am particularly interested in imitation learning, behavior cloning, diffusion-based policies, residual learning, and human-in-the-loop approaches for improving robustness and adaptability in real-world robotic systems.
-            </p>
-            <p>
-              More broadly, I am motivated by the challenge of building robots that can learn efficiently from both simulated and real-world data, generalize across visual and physical variations, and operate reliably outside controlled laboratory settings. Through my research, I aim to develop practical learning-based robotic systems that can support future applications in automation, healthcare, and assistive robotics.
-            </p>
-          </div>
-          <div class="hero-actions" aria-label="Quick links">
-            <a class="button primary" href="projects.html">View Projects</a>
-            <a class="button secondary" href="publications.html">Publications</a>
-          </div>
-        </div>
-      </section>
+        <button type="button" class="follow" aria-expanded="false" aria-controls="profile-links">Follow</button>
+        <ul class="profile-links" id="profile-links">
+          <li>Taipei, Taiwan</li>
+          <li class="school">B.S. in EE, NTNU</li>
+          <li class="email"><a href="mailto:henryku90911@gmail.com">Email</a></li>
+          <li class="github"><a href="https://github.com/KuNN0911">GitHub</a></li>
+          <li class="linkedin"><a href="https://www.linkedin.com/in/feng-chieh-ku/">LinkedIn</a></li>
+        </ul>
+      </aside>
 
-      <section id="education" class="section split-section">
-        <div class="section-heading">
-          <p class="eyebrow">Background</p>
-          <h2>Education</h2>
-        </div>
-        <div class="list-panel">
-          <article class="resume-item">
-            <span class="resume-date">Expected Sep 2026</span>
-            <div>
-              <h3>University of Michigan, Ann Arbor, MI</h3>
-              <p>MS in Robotics</p>
-            </div>
-          </article>
-          <article class="resume-item">
-            <span class="resume-date">Sep 2021 - Jun 2025</span>
-            <div>
-              <h3>National Taiwan Normal University (NTNU), Taipei, Taiwan</h3>
-              <p>BS in Electrical Engineering</p>
-              <ul class="education-details">
-                <li>Cumulative GPA: 4.17 / 4.3; ranked 3 / 63 from Fall 2021 to Jan 2025.</li>
-                <li>Selected coursework: Machine Learning, Neural Network, Computer Vision, Reinforcement Learning, Data Structure, Intelligent Humanoid Robot, Algorithm.</li>
-                <li>Student Project Presentation and Competition Award: 1st / 30, Fall 2023.</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section id="interests" class="section interests-section">
-        <div class="section-heading">
-          <p class="eyebrow">Research</p>
-          <h2>Research Interests</h2>
-        </div>
-        <div class="interest-grid">
-          <article>
-            <h3>Robot Learning</h3>
-            <p>Imitation learning, behavior cloning, diffusion-based policies, and scalable policy learning for robotic manipulation.</p>
-          </article>
-          <article>
-            <h3>Sim-to-Real Transfer</h3>
-            <p>Digital twins, NVIDIA Isaac Sim / Isaac Lab workflows, and deployment from simulation to real robotic platforms.</p>
-          </article>
-          <article>
-            <h3>Autonomous Manipulation</h3>
-            <p>Vision-based control, residual learning, and human-in-the-loop methods for robust manipulation in complex environments.</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="research-experience" class="section split-section">
-        <div class="section-heading">
-          <p class="eyebrow">Timeline</p>
-          <h2>Research Experience</h2>
-        </div>
-        <div class="timeline">
-          <article class="timeline-item">
-            <span class="timeline-date">Aug 2024 - Apr 2025</span>
-            <div>
-              <h3>AI Engineer Intern, Ret[AI]ling Data Co., Ltd., Taipei, Taiwan</h3>
-              <p class="tech-stack">Python / Flask / Redis / MongoDB Atlas / OpenAI Embeddings / LangGraph / RAG / Docker</p>
-              <p>Built multi-agent AI tourism assistant services with persistent conversation state, custom tool routing, and real-time context from maps, weather, and tourism APIs.</p>
-              <p>Developed RAG and LLM fine-tuning pipelines for government projects, including retrieval evaluation, data augmentation, LoRA quantization, and long-document parsing workflows.</p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section id="contact" class="section contact-section">
-        <div class="section-heading">
-          <p class="eyebrow">Contact</p>
-          <h2>Contact</h2>
-        </div>
+      <main>
+        <h1 id="about">About Me</h1>
         <p>
-          GitHub is the best place to start. More links, such as email, LinkedIn, or a resume, can be added here later.
+          Hello! I’m Feng-Chieh Ku, a robotics researcher. I study how robots can learn precise movements in simulation and repeat them in the real world, even when the lighting, objects or camera position change.
         </p>
-        <a class="button primary" href="https://github.com/KuNN0911" target="_blank" rel="noreferrer">Open GitHub</a>
-      </section>
-    </main>
+        <p>
+          I work with NVIDIA Isaac Sim, Isaac Lab and Universal Robots arms. My current research combines imitation learning, vision-based control and human feedback to improve how robots handle unfamiliar objects.
+        </p>
 
-    <footer class="site-footer">
-      <span>© <span id="year"></span> Feng-Chieh Ku</span>
-      <a href="#top">Back to top</a>
+        <section id="projects">
+          <h2>Selected Projects <a href="portfolio/">View all →</a></h2>
+          <h3><a href="portfolio/#automated-intelligent-billiard-robot">Automated Intelligent Billiard Robot</a></h3>
+          <p>A six-axis arm uses computer vision to locate the balls and line up a shot.</p>
+          <figure>
+            <video controls playsinline preload="metadata" width="1920" height="1080"
+                   poster="assets/billiards.webp" src="assets/billiards.mp4"
+                   aria-label="Automated Intelligent Billiard Robot demonstration">
+              <a href="assets/billiards.mp4">Watch the billiard robot demo (MP4)</a>
+            </video>
+            <figcaption>The robotic arm and the overhead camera view, shown side by side.</figcaption>
+          </figure>
+        </section>
+
+        <section id="education">
+          <h2>Education</h2>
+          <article>
+            <h3>University of Michigan, Ann Arbor</h3>
+            <p>MS in Robotics <span class="date">· Expected Sep 2026</span></p>
+          </article>
+          <article>
+            <h3>National Taiwan Normal University (NTNU), Taipei</h3>
+            <p>BS in Electrical Engineering <span class="date">· Sep 2021 – Jun 2025</span></p>
+            <ul>
+              <li>GPA of 4.17/4.3, ranked 3rd of 63 through January 2025.</li>
+              <li>First place out of 30 in the Student Project Presentation and Competition, Fall 2023.</li>
+              <li>Coursework included machine learning, neural networks, computer vision, reinforcement learning, intelligent humanoid robots, data structures and algorithms.</li>
+            </ul>
+          </article>
+        </section>
+
+        <section id="interests">
+          <h2>Research Interests</h2>
+          <ul>
+            <li><strong>Robot learning.</strong> Learning manipulation skills from demonstrations through behavior cloning and diffusion policies.</li>
+            <li><strong>Sim-to-real transfer.</strong> Using digital twins to test how a policy responds to changes in the physical environment.</li>
+            <li><strong>Autonomous manipulation.</strong> Combining visual feedback, residual learning and human guidance to correct errors during a task.</li>
+          </ul>
+        </section>
+
+        <section id="research-experience">
+          <h2>Research Experience</h2>
+          <h3>AI Engineer Intern, Ret[AI]ling Data Co., Ltd.</h3>
+          <p class="date">Taipei, Taiwan · Aug 2024 – Apr 2025</p>
+          <p>
+            I developed <a href="portfolio/#voyagemind">VoyageMind</a>, a travel assistant that draws on live maps, weather and tourism data. I also built retrieval and language model fine-tuning pipelines for government projects, including tools for evaluating answers and extracting tables and formulas from long documents.
+          </p>
+          <p><a href="publications.html">Publications and talks</a></p>
+        </section>
+
+        <section id="contact">
+          <h2>Contact</h2>
+          <p>For research questions or collaboration, <a href="mailto:henryku90911@gmail.com">email me</a> or connect with me on <a href="https://www.linkedin.com/in/feng-chieh-ku/">LinkedIn</a>.</p>
+        </section>
+      </main>
+    </div>
+
+    <footer>
+      <div class="wrap">
+        <span>© <span id="year"></span> Feng-Chieh Ku</span>
+        <a href="#top">Back to top ↑</a>
+      </div>
     </footer>
-
-    <script src="script.js"></script>
   </body>
 </html>

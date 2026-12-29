@@ -1,35 +1,20 @@
-# KuNN0911.github.io
+# Feng-Chieh Ku
 
-Feng-Chieh Ku's GitHub Pages personal website.
+Personal site for [kunn0911.github.io](https://kunn0911.github.io/). The site uses plain HTML, CSS and JavaScript with no build step.
 
-## Pages
+## Preview
 
-- `index.html` - home page with profile, about, education, research interests, research experience, and contact.
-- `publications.html` - standalone publications page.
-- `projects.html` - standalone projects page.
-- `Feng_Chieh_Ku_CV.pdf` - CV linked directly from the navigation.
-- `cv.html` - fallback page that redirects to the CV PDF.
+Run `python3 -m http.server 3000` from the repository root. Visit `http://localhost:3000/` for the profile or `http://localhost:3000/portfolio/` for projects.
 
-## Local Preview
+## Editing
 
-Open `index.html` directly in a browser.
+- `index.html` contains the biography, featured project, education and research experience.
+- `portfolio/index.html` lists projects. Keep each article’s ID stable for links to individual projects. The previous `projects.html` address redirects here.
+- `publications.html` lists conference presentations.
+- `Feng_Chieh_Ku_CV.pdf` is linked directly. The previous `cv.html` address redirects to the PDF.
+- Keep the navigation and profile in sync across the three content pages. The shared styles and mobile menu behavior live in `styles.css` and `script.js`.
+- `assets/` holds local illustrations and the portrait. The homepage and project page share `assets/billiards.mp4` (1080p H.264 with AAC audio) and the poster frame `assets/billiards.webp`.
 
-## GitHub Pages Setup
+## Deployment
 
-To use the account-level GitHub Pages URL:
-
-`https://kunn0911.github.io/`
-
-rename this repository to:
-
-`KuNN0911.github.io`
-
-Then go to:
-
-`Settings` -> `Pages` -> `Build and deployment` -> `Deploy from a branch`
-
-Select the `main` branch and `/root` folder.
-
-After GitHub finishes publishing, the site should be available at:
-
-`https://kunn0911.github.io/`
+For GitHub Pages, select **Deploy from a branch** with the `main` branch and `/ (root)` folder.
