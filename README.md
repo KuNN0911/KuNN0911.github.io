@@ -13,7 +13,7 @@ Run `python3 -m http.server 3000` from the repository root. Visit `http://localh
 - `publications.html` lists conference presentations.
 - `Feng_Chieh_Ku_CV.pdf` is linked directly. The previous `cv.html` address redirects to the PDF.
 - Keep the navigation and profile in sync across the three content pages. The shared styles and mobile menu behavior live in `styles.css` and `script.js`.
-- `assets/` holds local illustrations and the portrait. The homepage and project page share `assets/billiards.mp4` (1080p H.264 with AAC audio) and the poster frame `assets/billiards.webp`.
+- `assets/` holds local illustrations and the portrait. The homepage and project page share `assets/billiards.mp4` (1080p H.264 with AAC audio) and the poster frame `assets/billiards.webp`. The UR7e project uses `assets/ur7e.mp4` and `assets/ur7e.webp`.
 
 ## Deployment
 

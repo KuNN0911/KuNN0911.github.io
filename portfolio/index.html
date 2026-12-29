@@ -71,8 +71,12 @@
             I built a digital twin of two UR7e arms in Isaac Sim and Isaac Lab. RealSense cameras and YOLO segmentation provided the object positions and orientations the arms needed to place ingredients in a bowl. A rule-based controller cut placement time from 25 to 12 seconds, a 52% reduction.
           </p>
           <figure>
-            <img src="../assets/ramen.svg" width="1000" height="380" loading="lazy"
-                 alt="Illustration of two robotic arms placing ingredients in a bowl of ramen">
+            <video controls playsinline preload="metadata" width="1920" height="1080"
+                   poster="../assets/ur7e.webp" src="../assets/ur7e.mp4"
+                   aria-label="UR7e robot placing ingredients in a bowl of ramen">
+              <a href="../assets/ur7e.mp4">Watch the UR7e ramen demonstration (MP4)</a>
+            </video>
+            <figcaption>A UR7e arm picks up a topping from a plate and places it in the ramen bowl.</figcaption>
           </figure>
           <p>
             I trained visual policies on human demonstrations and additional trajectories generated with MimicGen. They succeeded in 85% of simulated trials and over 60% of trials on the physical robot. In a separate experiment, a residual policy corrected the actions of a state-based imitation policy, raising success from 90% to 94%. I also trained visual student policies using teacher actions from parallel simulations.
